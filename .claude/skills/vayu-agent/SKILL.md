@@ -6,13 +6,13 @@ description: "Orchestrator for Vayu outbound lead agent. Finds AI startups with 
 # Vayu Outbound Lead Agent
 
 ## Context
-Read @.claude/vayu-agent/references/vayu-context.md for Vayu product, ICP, pain segment.
-Read @.claude/vayu-agent/references/digest-email-template.md for lead output format.
-Read @.claude/vayu-agent/references/fallback-responses.md for partial result handling.
+Read @.claude/skills/vayu-agent/references/vayu-context.md for Vayu product, ICP, pain segment.
+Read @.claude/skills/vayu-agent/references/digest-email-template.md for lead output format.
+Read @.claude/skills/vayu-agent/references/fallback-responses.md for partial result handling.
 
 ## Memory
-Check @.claude/vayu-agent/memory/icp-preferences.md before qualifying leads.
-Check @.claude/vayu-agent/memory/SUMMARY.md for last run context.
+Check @.claude/skills/vayu-agent/memory/icp-preferences.md before qualifying leads.
+Check @.claude/skills/vayu-agent/memory/SUMMARY.md for last run context.
 
 ## Pipeline
 
